@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@ffmpeg/ffmpeg": "^0.12.15",
+    "pandoc-wasm": "^0.0.2"
+  }
+}
